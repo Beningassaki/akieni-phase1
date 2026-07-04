@@ -37,7 +37,7 @@ Aucune installation n'est nécessaire.
 
 1. Cloner le dépôt :
    ```bash
-   git clone https://github.com/Beningassaki/<akieni-phase1>.git
+   git clone https://github.com/Beningassaki/akieni-phase1.git
    ```
 2. Ouvrir `index.html` dans un navigateur (double-clic, ou clic droit → « Ouvrir avec »).
 
