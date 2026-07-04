@@ -1,6 +1,6 @@
 # Page de Profil Personnel — HTML Sémantique
 
-> Projet 3.1 · Phase 2 (HTML, CSS & Git) · Akieni Academy — Cohorte 2
+> Projet 3.1 · Phase 1 (HTML, CSS & Git) · Akieni Academy — Cohorte 2
 
 Page de profil personnel construite en **HTML5 pur**, avec CSS, avec une structure entièrement sémantique et accessible. Il s'agit du livrable 3.1 du module CSS de la formation full-stack d'Akieni Academy SEMAINE3.
 
