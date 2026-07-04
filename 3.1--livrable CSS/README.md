@@ -1,8 +1,8 @@
 # Page de Profil Personnel — HTML Sémantique
 
-> Projet 2.1 · Phase 2 (HTML, CSS & Git) · Akieni Academy — Cohorte 2
+> Projet 3.1 · Phase 2 (HTML, CSS & Git) · Akieni Academy — Cohorte 2
 
-Page de profil personnel construite en **HTML5 pur**, sans CSS, avec une structure entièrement sémantique et accessible. Il s'agit du premier livrable du module HTML de la formation full-stack d'Akieni Academy.
+Page de profil personnel construite en **HTML5 pur**, avec CSS, avec une structure entièrement sémantique et accessible. Il s'agit du livrable 3.1 du module CSS de la formation full-stack d'Akieni Academy SEMAINE3.
 
 ## Contenu de la page
 
@@ -16,31 +16,21 @@ Page de profil personnel construite en **HTML5 pur**, sans CSS, avec une structu
 
 ## Technologies
 
-- **HTML5** — balises sémantiques : `header`, `nav`, `main`, `section`, `footer`, `form`, `dl`
+- **HTML5** **CSS** — balises sémantiques : `header`, `nav`, `main`, `section`, `footer`, `form`, `dl`
 - Aucune dépendance, aucun framework
 
-> Ce projet est volontairement **sans CSS**. L'objectif de 2.1 est de maîtriser la structure et la sémantique HTML. La mise en forme sera ajoutée dans le projet 3.1.
+> Ce projet est volontairement **avec simple CSS**. L'objectif de 3.1 est de maîtriser la structure des proprietés de base du css pour une mise en forme belle et pratique.
 
 ## Structure du projet
 
 ```
-page-de-profil/
+3.1--livrable CSS/
 ├── index.html
+├── style.css
 ├── images/
 │   └── photo-identite.png
 └── README.md
 ```
-
-## Lancer le projet en local
-
-Aucune installation n'est nécessaire.
-
-1. Cloner le dépôt :
-   ```bash
-   git clone https://github.com/Beningassaki/<akieni-phase1>.git
-   ```
-2. Ouvrir `index.html` dans un navigateur (double-clic, ou clic droit → « Ouvrir avec »).
-
 ## Critères de qualité respectés
 
 - [x] Validation W3C sans erreur
@@ -48,13 +38,6 @@ Aucune installation n'est nécessaire.
 - [x] Image avec attribut `alt`
 - [x] Formulaire avec `label` correctement associés
 - [x] Code indenté et commenté
-
-## Ce que j'ai appris
-
-- La différence entre une balise sémantique (`<section>`) et une `<div>` neutre, et pourquoi elle compte pour l'accessibilité et le référencement
-- L'usage correct des listes de définition (`<dl>`, `<dt>`, `<dd>`)
-- L'association `label` ↔ `input` via les attributs `for` et `id`
-- La validation W3C comme réflexe qualité systématique
 
 ## Auteur
 
